@@ -1,0 +1,121 @@
+.experience-section {
+  position: relative;
+  background: radial-gradient(circle at 0% 50%, rgba(0, 240, 255, 0.05) 0%, transparent 60%);
+}
+
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 15px; /* Adjust based on dot size */
+  width: 2px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 3rem;
+  margin-bottom: 3rem;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: 8px;
+  top: 24px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--bg-primary);
+  border: 4px solid var(--neon-cyan);
+  box-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+  z-index: 1;
+}
+
+.timeline-item:hover .timeline-dot {
+  background: var(--neon-cyan);
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.8);
+}
+
+.timeline-content {
+  padding: 2rem;
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.timeline-role {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin-bottom: 0.3rem;
+}
+
+.timeline-company {
+  font-family: var(--font-main);
+  font-size: 1.1rem;
+  color: var(--neon-cyan);
+  font-weight: 500;
+}
+
+.timeline-duration {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  background: rgba(255,255,255,0.05);
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.timeline-contributions {
+  list-style: none;
+  padding-left: 0;
+}
+
+.timeline-contributions li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.timeline-contributions li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--neon-purple);
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .timeline::before {
+    left: 11px;
+  }
+  .timeline-dot {
+    left: 4px;
+    width: 14px;
+    height: 14px;
+  }
+  .timeline-item {
+    padding-left: 2rem;
+  }
+  .timeline-header {
+    flex-direction: column;
+  }
+}
