@@ -11,7 +11,7 @@
 
 .contact-info {
   padding: 4rem;
-  background: rgba(0, 240, 255, 0.02);
+  background: rgba(255, 255, 255, 0.01);
   border-right: 1px solid rgba(255, 255, 255, 0.05);
 }
 
@@ -114,9 +114,9 @@
 .form-group input:focus,
 .form-group textarea:focus {
   outline: none;
-  border-color: var(--neon-purple);
-  box-shadow: 0 0 10px rgba(176, 38, 255, 0.2);
-  background: rgba(0, 0, 0, 0.4);
+  border-color: var(--neon-cyan);
+  box-shadow: 0 0 15px rgba(0, 229, 255, 0.1);
+  background: rgba(0, 0, 0, 0.6);
 }
 
 .submit-btn {

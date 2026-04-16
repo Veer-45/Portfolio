@@ -86,9 +86,9 @@
 .tech-badge {
   font-size: 0.8rem;
   padding: 0.3rem 0.8rem;
-  background: rgba(176, 38, 255, 0.05);
-  border: 1px solid rgba(176, 38, 255, 0.2);
-  color: #d4a5ff;
+  background: rgba(0, 229, 255, 0.05);
+  border: 1px solid rgba(0, 229, 255, 0.2);
+  color: #a5f3ff;
   border-radius: 4px;
 }
 

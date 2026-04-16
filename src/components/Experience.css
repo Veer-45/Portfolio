@@ -1,6 +1,6 @@
 .experience-section {
   position: relative;
-  background: radial-gradient(circle at 0% 50%, rgba(0, 240, 255, 0.05) 0%, transparent 60%);
+  background: radial-gradient(circle at 0% 50%, rgba(0, 229, 255, 0.03) 0%, transparent 60%);
 }
 
 .timeline {
@@ -99,7 +99,7 @@
   content: '▹';
   position: absolute;
   left: 0;
-  color: var(--neon-purple);
+  color: var(--neon-cyan);
   font-weight: bold;
 }
 

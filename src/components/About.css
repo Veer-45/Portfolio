@@ -74,18 +74,18 @@
 }
 
 .neon-purple {
-  color: var(--neon-purple);
-  filter: drop-shadow(0 0 8px rgba(176, 38, 255, 0.4));
+  color: var(--neon-blue);
+  filter: drop-shadow(0 0 8px rgba(0, 102, 255, 0.4));
 }
 
 .neon-cyan {
   color: var(--neon-cyan);
-  filter: drop-shadow(0 0 8px rgba(0, 240, 255, 0.4));
+  filter: drop-shadow(0 0 8px rgba(0, 229, 255, 0.4));
 }
 
 .neon-blue {
   color: var(--neon-blue);
-  filter: drop-shadow(0 0 8px rgba(0, 81, 255, 0.4));
+  filter: drop-shadow(0 0 8px rgba(0, 102, 255, 0.4));
 }
 
 .highlight-card h4 {
