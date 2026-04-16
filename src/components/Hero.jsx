@@ -9,7 +9,7 @@ const Hero = () => {
 
       {/* Background Spline Container */}
       <div className="hero-spline-bg animate-fade-in delay-200">
-        <Spline scene="https://prod.spline.design/p7zq-TSh9i6dOIRg/scene.splinecode" />
+        <Spline scene="https://prod.spline.design/hAM7LyUo0qjgCOLi/scene.splinecode" />
       </div>
 
       <div className="container hero-container">
